@@ -1,0 +1,47 @@
+﻿@using dayLab.ViewModels
+@model subiectwith_Students
+@{
+    ViewData["Title"] = "Subject Students";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">
+                <i class="fas fa-book me-2"></i>@Model.subiectName
+            </h3>
+            <small class="opacity-75">Students enrolled in this subject</small>
+        </div>
+        <div class="card-body p-4">
+            @if (Model.students != null && Model.students.Any())
+            {
+                <div class="row g-3">
+                    @foreach (var student in Model.students)
+                    {
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card border-primary h-100">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                            <i class="fas fa-user-graduate"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0 fw-bold">@student</h6>
+                                            <small class="text-muted">Student</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning text-center">
+                    <i class="fas fa-exclamation-triangle me-2"></i>No students are currently enrolled in this subject.
+                </div>
+            }
+        </div>
+    </div>
+</div>

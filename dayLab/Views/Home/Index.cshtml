@@ -1,0 +1,63 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container-fluid px-0">
+    <!-- Hero Section -->
+    <div class="bg-primary text-white py-5 mb-5">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold mb-3">
+                <i class="fas fa-graduation-cap me-3"></i>Welcome to dayLab
+            </h1>
+            <p class="lead mb-4">A comprehensive learning management system for managing courses, instructors, and students</p>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="container">
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-book fa-2x"></i>
+                        </div>
+                        <h4 class="card-title fw-bold">Courses Management</h4>
+                        <p class="card-text text-muted">Manage all your courses, track hours, degrees, and department associations.</p>
+                        <a asp-controller="Course" asp-action="Index" class="btn btn-primary mt-3">
+                            View Courses <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-chalkboard-teacher fa-2x"></i>
+                        </div>
+                        <h4 class="card-title fw-bold">Instructors</h4>
+                        <p class="card-text text-muted">Browse and manage instructor profiles, departments, and course assignments.</p>
+                        <a asp-controller="instructor" asp-action="Index" class="btn btn-success mt-3">
+                            View Instructors <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-user-graduate fa-2x"></i>
+                        </div>
+                        <h4 class="card-title fw-bold">Students</h4>
+                        <p class="card-text text-muted">Track student progress, grades, and course enrollments efficiently.</p>
+                        <a asp-controller="Student" asp-action="Index" class="btn btn-info mt-3">
+                            View Students <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
